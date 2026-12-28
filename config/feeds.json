@@ -1,0 +1,86 @@
+{
+  "title": "Daily Pulse — Tech, AI & Gaming",
+  "subtitle": "Rassegna giornaliera automatica dalle migliori fonti italiane e internazionali",
+  "repo_url": "https://github.com/acejoker93/daily-tech-gaming-digest",
+  "timezone": "Europe/Rome",
+  "categories": {
+    "tech": {
+      "label": "Tech & AI"
+    },
+    "gaming": {
+      "label": "Gaming"
+    }
+  },
+  "feeds": [
+    {
+      "name": "Tom's Hardware IT",
+      "url": "https://www.tomshw.it/feed/",
+      "category": "tech",
+      "lang": "IT",
+      "max_items": 8
+    },
+    {
+      "name": "HDblog",
+      "url": "https://www.hdblog.it/rss/",
+      "category": "tech",
+      "lang": "IT",
+      "max_items": 8
+    },
+    {
+      "name": "Punto Informatico",
+      "url": "https://www.punto-informatico.it/feed/",
+      "category": "tech",
+      "lang": "IT",
+      "max_items": 6
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "tech",
+      "lang": "EN",
+      "max_items": 8
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://hnrss.org/frontpage?count=10",
+      "category": "tech",
+      "lang": "EN",
+      "max_items": 8
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "category": "tech",
+      "lang": "EN",
+      "max_items": 6
+    },
+    {
+      "name": "IGN Italia",
+      "url": "https://it.ign.com/feed.xml",
+      "category": "gaming",
+      "lang": "IT",
+      "max_items": 10
+    },
+    {
+      "name": "SpazioGames",
+      "url": "https://www.spaziogames.it/feed",
+      "category": "gaming",
+      "lang": "IT",
+      "max_items": 10
+    },
+    {
+      "name": "PC Gamer",
+      "url": "https://www.pcgamer.com/rss/",
+      "category": "gaming",
+      "lang": "EN",
+      "max_items": 8
+    },
+    {
+      "name": "Eurogamer",
+      "url": "https://www.eurogamer.net/feed",
+      "category": "gaming",
+      "lang": "EN",
+      "max_items": 8
+    }
+  ]
+}
